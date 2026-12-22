@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGrow Solutions | Software, App & Social Media Agency Kanpur</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            indigo: '#4F46E5',
+                            blue: '#2563EB',
+                            emerald: '#10B981',
+                            dark: '#0B0F19',
+                            card: '#111827'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0B0F19;
+            color: #F3F4F6;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #60A5FA, #818CF8, #34D399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-glow {
+            background: radial-gradient(circle at 50% 0%, rgba(79, 70, 229, 0.25) 0%, rgba(16, 185, 129, 0.08) 40%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- 1. Sticky Navigation Bar -->
+    <header class="fixed top-0 w-full z-50 bg-[#0B0F19]/80 backdrop-blur-md border-b border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-emerald-500 flex items-center justify-center shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+                        <i data-lucide="cpu" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-bold text-xl tracking-tight text-white block leading-none">WebGrow Solutions<span class="text-emerald-400">.</span></span>
+                        <span class="text-[11px] text-gray-400 font-medium tracking-wider uppercase">Kanpur Digital Lab</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+                    <a href="#services" class="hover:text-white transition-colors">Services</a>
+                    <a href="#work" class="hover:text-white transition-colors">Work</a>
+                    <a href="#process" class="hover:text-white transition-colors">Process</a>
+                    <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+                </nav>
+
+                <!-- Primary CTA -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold shadow-lg shadow-indigo-500/25 transition-all hover:-translate-y-0.5 flex items-center gap-2">
+                        <span>Free Consultation</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-gray-400 hover:text-white hover:bg-gray-800 transition-colors" aria-label="Menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#111827] border-b border-gray-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#services" class="block px-3 py-2 rounded-lg text-gray-300 hover:text-white hover:bg-gray-800">Services</a>
+            <a href="#work" class="block px-3 py-2 rounded-lg text-gray-300 hover:text-white hover:bg-gray-800">Work / Projects</a>
+            <a href="#process" class="block px-3 py-2 rounded-lg text-gray-300 hover:text-white hover:bg-gray-800">How We Work</a>
+            <a href="#pricing" class="block px-3 py-2 rounded-lg text-gray-300 hover:text-white hover:bg-gray-800">Pricing Packages</a>
+            <a href="#contact" class="block px-3 py-2 rounded-lg text-gray-300 hover:text-white hover:bg-gray-800">Contact Us</a>
+            <a href="#contact" class="block w-full text-center px-4 py-3 mt-2 rounded-xl bg-indigo-600 text-white font-semibold">Free Consultation</a>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-28 overflow-hidden hero-glow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-300 text-xs sm:text-sm font-medium mb-8">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                Kanpur's Trusted Tech & Digital Growth Partner
+            </div>
+
+            <!-- Headline -->
+            <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white max-w-4xl mx-auto leading-[1.15]">
+                Grow Your Business Digitally With <span class="gradient-text">Software, Apps & Social Media</span> All In One Place
+            </h1>
+
+            <!-- Subtext -->
+            <p class="mt-6 text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
+                Custom Billing Software, Updates And Maintenance For Existing Software, Mobile Apps & Complete Instagram & Facebook Management.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-500 hover:to-blue-500 text-white font-semibold text-base shadow-xl shadow-indigo-500/25 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                    <span>Start Your Project</span>
+                    <i data-lucide="rocket" class="w-5 h-5"></i>
+                </a>
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gray-800/80 hover:bg-gray-800 border border-gray-700 text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
+                    <span>Our Services</span>
+                    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                </a>
+            </div>
+
+            <!-- Quick Trust Stats -->
+            <div class="mt-16 pt-10 border-t border-gray-800/80 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+                <div>
+                    <div class="font-heading text-3xl sm:text-4xl font-bold text-white">120+</div>
+                    <div class="text-sm text-gray-400 mt-1">Projects Delivered</div>
+                </div>
+                <div>
+                    <div class="font-heading text-3xl sm:text-4xl font-bold text-emerald-400">85+</div>
+                    <div class="text-sm text-gray-400 mt-1">Happy Clients in UP</div>
+                </div>
+                <div>
+                    <div class="font-heading text-3xl sm:text-4xl font-bold text-white">99.9%</div>
+                    <div class="text-sm text-gray-400 mt-1">App & Software Uptime</div>
+                </div>
+                <div>
+                    <div class="font-heading text-3xl sm:text-4xl font-bold text-indigo-400">24/7</div>
+                    <div class="text-sm text-gray-400 mt-1">Update & Bug Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section id="services" class="py-24 bg-[#0E1320] border-y border-gray-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-emerald-400 font-semibold text-sm tracking-wider uppercase">Our Services</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-2">A Complete Solution For Every Digital Need</h2>
+                <p class="text-gray-400 mt-4">Whether it's developing new software, upgrading existing systems, or growing your social media presence, our expert team has you covered.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-[#111827] border border-gray-800 hover:border-indigo-500/50 rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center mb-5 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                        <i data-lucide="database" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Custom Software Development</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">We create custom software solutions tailored to your business needs, ensuring seamless integration and optimal performance.</p>
+                    <ul class="text-xs text-gray-300 space-y-1.5">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> GST Ready Billing & Invoices</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Stock & Inventory Alerts</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-[#111827] border border-gray-800 hover:border-emerald-500/50 rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-5 group-hover:bg-emerald-500 group-hover:text-white transition-colors">
+                        <i data-lucide="refresh-cw" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Software Update & Maintenance</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">Upgrade your existing software and keep it running smoothly with regular updates and maintenance.</p>
+                    <ul class="text-xs text-gray-300 space-y-1.5">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Speed Optimization & Bug Fixes</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Cloud Backup & Security</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-[#111827] border border-gray-800 hover:border-blue-500/50 rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-5 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <i data-lucide="smartphone" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Mobile & Web App Development</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">Android, iOS aur fast Web Apps (PWAs) — food ordering, appointment booking, delivery tracking aur coaching apps.</p>
+                    <ul class="text-xs text-gray-300 space-y-1.5">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> UPI & Payment Gateway Integration</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Play Store Publishing Support</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-[#111827] border border-gray-800 hover:border-pink-500/50 rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-pink-500/10 text-pink-400 flex items-center justify-center mb-5 group-hover:bg-pink-600 group-hover:text-white transition-colors">
+                        <i data-lucide="instagram" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Social Media Handling</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">Complete management of your Instagram and Facebook pages — creating trending Reels, designing creative graphics, writing engaging captions, and posting daily.</p>
+                    <ul class="text-xs text-gray-300 space-y-1.5">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> 12–20 Posts & Reels / Month</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> DM & Comment Engagement</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-[#111827] border border-gray-800 hover:border-purple-500/50 rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center mb-5 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                        <i data-lucide="layout" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Website Design & UI/UX</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">We create modern, responsive websites and user-friendly interfaces that deliver an exceptional user experience.</p>
+                    <ul class="text-xs text-gray-300 space-y-1.5">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Modern Responsive Design</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Free SSL & Fast Hosting Setup</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-[#111827] border border-gray-800 hover:border-amber-500/50 rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-5 group-hover:bg-amber-500 group-hover:text-white transition-colors">
+                        <i data-lucide="trending-up" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-2">Digital Growth & Local SEO</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">We help businesses grow their online presence and attract local customers through effective search engine optimization strategies.</p>
+                    <ul class="text-xs text-gray-300 space-y-1.5">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Google Business Profile Setup</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Targeted Lead Gen Campaigns</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Featured Work / Portfolio Section -->
+    <section id="work" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+                <div>
+                    <span class="text-indigo-400 font-semibold text-sm tracking-wider uppercase">Our Projects</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-2">Featured Projects & Case Studies</h2>
+                </div>
+                <p class="text-gray-400 max-w-md text-sm">The following projects highlight the tailored digital solutiions ranging from business software and mobile apps to targeted marketing caampaigns that we have developed to help different clients grow.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-[#111827] border border-gray-800 rounded-2xl overflow-hidden group hover:border-indigo-500/40 transition-all">
+                    <div class="h-48 bg-gradient-to-br from-indigo-900/60 via-slate-900 to-blue-900/40 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-500/30 text-indigo-300 text-xs font-medium">Mobile App + UPI</span>
+                            <i data-lucide="utensils" class="w-8 h-8 text-indigo-400/80"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-2xl font-bold text-white">Maa Ki Rasoi Cloud Kitchen App</h3>
+                            <p class="text-gray-300 text-sm mt-1">Direct food ordering app — Save your Swiggy/Zomato commission.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex items-center justify-between border-t border-gray-800/80">
+                        <div class="text-xs text-gray-400"><strong class="text-emerald-400">+40% Orders</strong> direct app se within 60 days</div>
+                        <span class="text-xs font-medium text-gray-300">Ratanpur Panki, Kanpur</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-[#111827] border border-gray-800 rounded-2xl overflow-hidden group hover:border-emerald-500/40 transition-all">
+                    <div class="h-48 bg-gradient-to-br from-emerald-900/50 via-slate-900 to-teal-900/40 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 text-xs font-medium">Custom Software</span>
+                            <i data-lucide="dumbbell" class="w-8 h-8 text-emerald-400/80"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-2xl font-bold text-white">Muscles Gym Management System</h3>
+                            <p class="text-gray-300 text-sm mt-1">Biometric attendance, WhatsApp fee reminders & diet plan portal.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex items-center justify-between border-t border-gray-800/80">
+                        <div class="text-xs text-gray-400"><strong class="text-emerald-400">100% Automated</strong> monthly fee tracking</div>
+                        <span class="text-xs font-medium text-gray-300">Awas Vikash, Kanpur</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-[#111827] border border-gray-800 rounded-2xl overflow-hidden group hover:border-blue-500/40 transition-all">
+                    <div class="h-48 bg-gradient-to-br from-blue-900/50 via-slate-900 to-cyan-900/40 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-full bg-blue-500/20 border border-blue-500/30 text-blue-300 text-xs font-medium">Web App + Update</span>
+                            <i data-lucide="graduation-cap" class="w-8 h-8 text-blue-400/80"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-2xl font-bold text-white">SkyHigh Coaching Portal</h3>
+                            <p class="text-gray-300 text-sm mt-1">Student attendance, PDF notes, test series aur online fees portal.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex items-center justify-between border-t border-gray-800/80">
+                        <div class="text-xs text-gray-400"><strong class="text-emerald-400">2,500+ Students</strong> active daily</div>
+                        <span class="text-xs font-medium text-gray-300">Keshavpuram, Kanpur</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-[#111827] border border-gray-800 rounded-2xl overflow-hidden group hover:border-pink-500/40 transition-all">
+                    <div class="h-48 bg-gradient-to-br from-pink-900/50 via-slate-900 to-purple-900/40 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-full bg-pink-500/20 border border-pink-500/30 text-pink-300 text-xs font-medium">Social Media Growth</span>
+                            <i data-lucide="video" class="w-8 h-8 text-pink-400/80"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-2xl font-bold text-white">Vastra  Instagram Handling</h3>
+                            <p class="text-gray-300 text-sm mt-1">Reels shooting, editing, festival graphics aur local Meta ads.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex items-center justify-between border-t border-gray-800/80">
+                        <div class="text-xs text-gray-400"><strong class="text-emerald-400">12x Reach</strong> & 180+ DM inquiries/month</div>
+                        <span class="text-xs font-medium text-gray-300">Karrahi, Kanpur</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. How We Work (4-Step Process) -->
+    <section id="process" class="py-24 bg-[#0E1320] border-y border-gray-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-emerald-400 font-semibold text-sm tracking-wider uppercase">Our Work Process</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-2">Launch In 4 Simple Steps </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="relative bg-[#111827] border border-gray-800 rounded-2xl p-6">
+                    <span class="font-heading text-5xl font-extrabold text-gray-800 absolute top-4 right-5">01</span>
+                    <div class="w-10 h-10 rounded-lg bg-indigo-500/20 text-indigo-400 flex items-center justify-center mb-4">
+                        <i data-lucide="message-square" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-white mb-2">Understanding Requirements</h3>
+                    <p class="text-gray-400 text-sm">We thoroughly discuss your business goals and features to ensure a clear understanding of your needs.</p>
+                </div>
+
+                <div class="relative bg-[#111827] border border-gray-800 rounded-2xl p-6">
+                    <span class="font-heading text-5xl font-extrabold text-gray-800 absolute top-4 right-5">02</span>
+                    <div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center mb-4">
+                        <i data-lucide="code-2" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-white mb-2">Design & Development</h3>
+                    <p class="text-gray-400 text-sm">Once requirements are understood, we create modern UI mockups and develop the software or app with clean, efficient code.</p>
+                </div>
+
+                <div class="relative bg-[#111827] border border-gray-800 rounded-2xl p-6">
+                    <span class="font-heading text-5xl font-extrabold text-gray-800 absolute top-4 right-5">03</span>
+                    <div class="w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-4">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-white mb-2">Testing & Launch</h3>
+                    <p class="text-gray-400 text-sm">Once testing is complete, we launch your project to the live environment.</p>
+                </div>
+
+                <div class="relative bg-[#111827] border border-gray-800 rounded-2xl p-6">
+                    <span class="font-heading text-5xl font-extrabold text-gray-800 absolute top-4 right-5">04</span>
+                    <div class="w-10 h-10 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center mb-4">
+                        <i data-lucide="headphones" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-white mb-2">Update & Support</h3>
+                    <p class="text-gray-400 text-sm">Even after launch, you'll receive regular updates, bug fixes, and social media growth support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Transparent Pricing / Packages -->
+    <section id="pricing" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-indigo-400 font-semibold text-sm tracking-wider uppercase">Transparent Pricing</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-2">Budget-Friendly Packages</h2>
+                <p class="text-gray-400 mt-3 text-sm">No hidden charges. Custom quotes available based on your requirements.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                <!-- Plan 1 -->
+                <div class="bg-[#111827] border border-gray-800 rounded-2xl p-8 flex flex-col">
+                    <h3 class="font-heading text-xl font-bold text-white">Starter Website / Update</h3>
+                    <p class="text-gray-400 text-sm mt-1">Best for small businesses and website updates.</p>
+                    <div class="my-6">
+                        <span class="font-heading text-4xl font-extrabold text-white">₹7,999</span>
+                        <span class="text-gray-400 text-sm"> / one-time</span>
+                    </div>
+                    <ul class="space-y-3 text-sm text-gray-300 flex-1 mb-8">
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 5-Page Modern Responsive Website</li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> WhatsApp Chat & Inquiry Form</li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Google Maps & Basic SEO Setup</li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 3 Months Free Bug-Fix Support</li>
+                    </ul>
+                    <a href="#contact" class="w-full py-3.5 rounded-xl border border-gray-700 hover:border-indigo-500 text-white font-semibold text-center transition-colors">Select Starter Plan</a>
+                </div>
+
+                <!-- Plan 2 (Popular) -->
+                <div class="bg-gradient-to-b from-indigo-950/60 to-[#111827] border-2 border-indigo-500 rounded-2xl p-8 flex flex-col relative shadow-2xl shadow-indigo-500/10">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-indigo-500 text-white text-xs font-bold uppercase tracking-wider">Most Popular</div>
+                    <h3 class="font-heading text-xl font-bold text-white">Business Software + App</h3>
+                    <p class="text-gray-300 text-sm mt-1">Ideal for shops, gyms, clinics, and growing startups.</p>
+                    <div class="my-6">
+                        <span class="font-heading text-4xl font-extrabold text-white">₹24,999</span>
+                        <span class="text-gray-300 text-sm"> / starting</span>
+                    </div>
+                    <ul class="space-y-3 text-sm text-gray-200 flex-1 mb-8">
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Custom Billing / CRM / Inventory Software</li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Android App / Progressive Web App</li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> UPI Payment & Admin Dashboard</li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 6 Months Free Updates & Maintenance</li>
+                    </ul>
+                    <a href="#contact" class="w-full py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-center shadow-lg shadow-indigo-500/25 transition-colors">Get Started Now</a>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="bg-[#111827] border border-gray-800 rounded-2xl p-8 flex flex-col">
+                    <h3 class="font-heading text-xl font-bold text-white">Social Media & Growth</h3>
+                    <p class="text-gray-400 text-sm mt-1">Complete Instagram, Facebook & Leads handling.</p>
+                    <div class="my-6">
+                        <span class="font-heading text-4xl font-extrabold text-white">₹9,999</span>
+                        <span class="text-gray-400 text-sm"> / month</span>
+                    </div>
+                    <ul class="space-y-3 text-sm text-gray-300 flex-1 mb-8">
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 12 Creative Posts + 8 Reels Editing</li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Page Management & Daily Scheduling</li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Meta / Instagram Ads Setup (Ad spend extra)</li>
+                        <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Monthly Growth & Lead Report</li>
+                    </ul>
+                    <a href="#contact" class="w-full py-3.5 rounded-xl border border-gray-700 hover:border-emerald-500 text-white font-semibold text-center transition-colors">Book Growth Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Interactive Project Inquiry / Contact Form -->
+    <section id="contact" class="py-24 bg-[#0E1320] border-t border-gray-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <!-- Contact Info -->
+                <div>
+                    <span class="text-emerald-400 font-semibold text-sm tracking-wider uppercase">Contact Us</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-2">Lets Start Your Project</h2>
+                    <p class="text-gray-400 mt-4 leading-relaxed">
+                        Fill out the form below and our team will get back to you within 2 hours.
+                    </p>
+
+                    <div class="mt-8 space-y-5">
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-gray-800 flex items-center justify-center text-indigo-400 shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <div class="text-white font-semibold">Office Location</div>
+                                <div class="text-gray-400 text-sm">Rawatpur, Kanpur, Uttar Pradesh 208019</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-gray-800 flex items-center justify-center text-emerald-400 shrink-0">
+                                <i data-lucide="phone-call" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <div class="text-white font-semibold">Call / WhatsApp</div>
+                                <div class="text-gray-400 text-sm">+91 90226535822 (Mon–Sat, 10 AM – 8 PM)</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-gray-800 flex items-center justify-center text-blue-400 shrink-0">
+                                <i data-lucide="mail" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <div class="text-white font-semibold">Email</div>
+                                <div class="text-gray-400 text-sm">hello@webgrowsolutions.in</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct WhatsApp Button -->
+                    <a href="https://wa.me/9190226535822?text=Namaste%20WebGrow!%20Mujhe%20apne%20business%20ke%20liye%20software/app/social%20media%20service%20chahiye." target="_blank" rel="noopener noreferrer" class="mt-10 inline-flex items-center gap-3 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold shadow-lg shadow-emerald-600/20 transition-all">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>Direct Chat On Whatsapp</span>
+                    </a>
+                </div>
+
+                <!-- Form Card -->
+                <div class="bg-[#111827] border border-gray-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+                    <form id="inquiry-form" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-1.5">Your Name *</label>
+                                <input type="text" id="name" required placeholder="e.g., Rahul Verma" class="w-full px-4 py-3 rounded-xl bg-[#0B0F19] border border-gray-700 text-white focus:outline-none focus:border-indigo-500 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-1.5">Phone / WhatsApp *</label>
+                                <input type="tel" id="phone" required placeholder="e.g., 9876543210" class="w-full px-4 py-3 rounded-xl bg-[#0B0F19] border border-gray-700 text-white focus:outline-none focus:border-indigo-500 text-sm">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-1.5">Business Type</label>
+                                <input type="text" id="business" placeholder="e.g., Shop, Coaching, Gym" class="w-full px-4 py-3 rounded-xl bg-[#0B0F19] border border-gray-700 text-white focus:outline-none focus:border-indigo-500 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-1.5">Which Service Do You Need? *</label>
+                                <select id="service" required class="w-full px-4 py-3 rounded-xl bg-[#0B0F19] border border-gray-700 text-white focus:outline-none focus:border-indigo-500 text-sm">
+                                    <option value="Custom Software Development">Custom Software Development</option>
+                                    <option value="Software Update & Maintenance">Software Update & Maintenance</option>
+                                    <option value="Mobile & Web App Development">Mobile & Web App Development</option>
+                                    <option value="Social Media Handling">Social Media Handling (Insta/FB)</option>
+                                    <option value="Website Design & SEO">Website Design & Local SEO</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-300 mb-1.5">Your Requirements</label>
+                            <textarea id="message" rows="4" placeholder="Please provide more details about what you need..." class="w-full px-4 py-3 rounded-xl bg-[#0B0F19] border border-gray-700 text-white focus:outline-none focus:border-indigo-500 text-sm"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-base shadow-lg shadow-indigo-500/25 transition-all flex items-center justify-center gap-2">
+                            <span>Request Free Consultation</span>
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+
+                    <!-- Instant Confirmation Message Box (Replaces alert) -->
+                    <div id="form-success" class="hidden mt-5 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 shrink-0 mt-0.5"></i>
+                        <div>
+                            <strong class="block text-white">Thank You! Your request has been received.</strong>
+                            Our team will contact you shortly on the number provided you.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Clean Footer -->
+    <footer class="bg-[#0B0F19] border-t border-gray-800/80 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-600 to-emerald-500 flex items-center justify-center">
+                        <i data-lucide="cpu" class="w-4 h-4 text-white"></i>
+                    </div>
+                    <span class="font-heading font-bold text-lg text-white">WebGrow Solutions</span>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+                    <a href="#services" class="hover:text-white transition-colors">Services</a>
+                    <a href="#work" class="hover:text-white transition-colors">Work</a>
+                    <a href="#process" class="hover:text-white transition-colors">Process</a>
+                    <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+                </div>
+
+                <div class="flex items-center gap-4 text-gray-400">
+                    <a href="#" class="p-2 rounded-lg bg-gray-900 hover:text-white hover:bg-gray-800 transition-colors" aria-label="Instagram"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                    <a href="#" class="p-2 rounded-lg bg-gray-900 hover:text-white hover:bg-gray-800 transition-colors" aria-label="Facebook"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+                    <a href="#" class="p-2 rounded-lg bg-gray-900 hover:text-white hover:bg-gray-800 transition-colors" aria-label="LinkedIn"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-8 border-t border-gray-800/60 text-center text-xs text-gray-500">
+                &copy; 2026 WebGrow Solutions, Kanpur. All rights reserved. Built with ❤️ for Indian Businesses.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Inquiry Form Handling
+        const form = document.getElementById('inquiry-form');
+        const successBox = document.getElementById('form-success');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Show confirmation box
+            successBox.classList.remove('hidden');
+            form.reset();
+            // Hide after 6 seconds
+            setTimeout(() => {
+                successBox.classList.add('hidden');
+            }, 6000);
+        });
+    </script>
+</body>
+</html>
